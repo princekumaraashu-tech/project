@@ -1,0 +1,21 @@
+Name : prince kumar
+Age  : 17
+Mode : n
+Room : 1
+Phone: -1801166716
+Status: Admitted
+
+Name : raj
+Age  : 24
+Mode : n
+Room : 2
+Phone: 890987809
+Status: admited
+
+Name : sam
+Age  : 16
+Mode : e
+Room : 3
+Phone: 987898798
+Status: Admitted
+
